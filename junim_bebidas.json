@@ -44,20 +44,14 @@
       "itemsText": "",
       "products": [
         {
-          "id": "prod_1795892334305_2_70",
-          "name": "",
-          "price": "0,00",
-          "image": ""
-        },
-        {
           "id": "prod_1795892334305_1_404",
-          "name": "",
+          "name": "Cerveja",
           "price": "0,00",
           "image": ""
         },
         {
           "id": "prod_1795892334304_0_543",
-          "name": "",
+          "name": "Coca",
           "price": "0,00",
           "image": ""
         }
