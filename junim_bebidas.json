@@ -44,9 +44,21 @@
       "itemsText": "",
       "products": [
         {
-          "id": "prod_1795891915464_0_940",
-          "name": "Teclado gamer",
-          "price": "5",
+          "id": "prod_1795892334305_2_70",
+          "name": "",
+          "price": "0,00",
+          "image": ""
+        },
+        {
+          "id": "prod_1795892334305_1_404",
+          "name": "",
+          "price": "0,00",
+          "image": ""
+        },
+        {
+          "id": "prod_1795892334304_0_543",
+          "name": "",
+          "price": "0,00",
           "image": ""
         }
       ],
