@@ -42,7 +42,14 @@
       "storeName": "Junim Bebidas",
       "deliveryFee": "5",
       "itemsText": "",
-      "products": [],
+      "products": [
+        {
+          "id": "prod_1795891915464_0_940",
+          "name": "Teclado gamer",
+          "price": "5",
+          "image": ""
+        }
+      ],
       "storeStatusMode": "auto",
       "openTime": "09:00",
       "closeTime": "23:00",
