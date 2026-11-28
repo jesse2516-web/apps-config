@@ -44,14 +44,26 @@
       "itemsText": "",
       "products": [
         {
-          "id": "prod_1795892334305_1_404",
+          "id": "prod_1795892589578_0_741",
           "name": "Cerveja",
           "price": "0,00",
           "image": ""
         },
         {
-          "id": "prod_1795892334304_0_543",
+          "id": "prod_1795892583361_0_163",
           "name": "Coca",
+          "price": "0,00",
+          "image": ""
+        },
+        {
+          "id": "prod_1795892334305_1_404",
+          "name": "Agua",
+          "price": "0,00",
+          "image": ""
+        },
+        {
+          "id": "prod_1795892334304_0_543",
+          "name": "Whisky ",
           "price": "0,00",
           "image": ""
         }
